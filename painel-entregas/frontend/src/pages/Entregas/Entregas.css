@@ -1,0 +1,51 @@
+.pagina-entregas {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.conteudo-entregas {
+  width: 100%;
+  max-width: 1100px;
+  margin: 32px auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.formulario-entrega {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-end;
+}
+
+.formulario-entrega .campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.formulario-entrega label {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.acoes-formulario,
+.acoes-tabela {
+  display: flex;
+  gap: 8px;
+}
+
+.usuario-menu {
+  margin-right: 12px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.barra-tabela {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 12px;
+}
